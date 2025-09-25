@@ -1,18 +1,17 @@
 # Dermoscopic GPT Evolution
 
-A comprehensive dermoscopic image classification system that leverages multiple state-of-the-art AI models to classify skin lesions as either "Melanoma" or "Benign". This project extends and builds upon the foundational work by [Jinge Wang](https://github.com/JingeW/Dermoscopic-Image-ICL-GPT4), implementing advanced multi-model evaluation across OpenAI GPT models, Google Gemini, and Mistral AI.
+A comprehensive dermoscopic image classification system that leverages multiple state-of-the-art AI models to classify skin lesions as either "Melanoma" or "Benign". This project extends and builds upon the foundational work by [Jinge Wang](https://github.com/JingeW/Dermoscopic-Image-ICL-GPT4), implementing advanced multi-model evaluation across multiple OpenAI GPT variants, with additional code for testing alternative models.
 
 ## 🚀 Research Background
 
-This project is an **extended version** of the pioneering work on dermoscopic image classification using GPT-4V with in-context learning (ICL). The original research by [Jinge Wang](https://github.com/JingeW/Dermoscopic-Image-ICL-GPT4) demonstrated that few-shot learning could boost GPT-4V classification accuracy from around 50% to 75% using just 2-3 examples.
+This project is an **extended version** of the work on dermoscopic image classification using GPT-4V with in-context learning (ICL). The original research by [Jinge Wang](https://github.com/JingeW/Dermoscopic-Image-ICL-GPT4) demonstrated that few-shot learning could boost GPT-4V classification accuracy from around 50% to 75% using just 2-3 examples.
 
 ### 📄 Associated Research Paper
 
 **"Evolving performance of GPT models in dermoscopic diagnosis. Comment on 'comparative assessment of GPT-4 vision in dermoscopic image analysis'"**
 
 - **Authors**: Halima Akhter, Mohammad Iqbal Nouyed, Donald A. Adjeroh, Gangqing Hu
-- **Journal**: Journal of the American Academy of Dermatology (JAAD)
-- **Status**: Under review (Manuscript ID: JAAD-D-25-03452)
+- **Status**: Under review
 - **Key Findings**:
   - Newer GPT models (GPT-4.1, GPT-5, o3) show marked improvement over earlier versions
   - Advanced prompting strategies enhance accuracy to 75-80%
@@ -32,14 +31,13 @@ This project follows the exact workflow established by Jinge Wang's original res
 #### 1. **Expanded Model Evaluation**
 - **Original**: GPT-4 Turbo only
 - **This Work**: 9 different OpenAI model variants (GPT-4 Turbo, GPT-4o, o3, GPT-4.1, GPT-5, etc.)
-- **Added**: Google Gemini (1.5 Pro/Flash) and Mistral AI models
-- **Total**: 11+ different AI models across 3 providers
+- **Additional Code**: Implementation for testing alternative models (Google Gemini, Mistral AI)
 
 #### 2. **Modified API Calling Scripts**
 - **Rewrote** Jinge's API calling code to support multiple OpenAI models
-- **Created new** API interfaces for Gemini and Mistral
-- **Enhanced** error handling and retry mechanisms
-- **Added** model-specific parameter optimization
+- **Enhanced** error handling and retry mechanisms for OpenAI API calls
+- **Added** model-specific parameter optimization for different GPT variants
+- **Additional Implementation**: API interfaces for alternative models (Gemini, Mistral)
 
 #### 3. **Advanced Statistical Analysis**
 - **Original**: Basic accuracy reporting
@@ -54,17 +52,17 @@ This project follows the exact workflow established by Jinge Wang's original res
 - **Added** statistical significance visualization
 
 ### Novel Contributions
-- **Multi-provider AI evaluation**: First comprehensive comparison across OpenAI, Google, and Mistral
-- **Model evolution tracking**: Systematic evaluation of how newer model iterations improve performance
+- **Multi-model GPT evaluation**: Comprehensive comparison across multiple OpenAI GPT iterations
+- **Model evolution tracking**: Systematic evaluation of how newer GPT model versions improve performance
 - **Statistical rigor**: T-test analysis for significance testing between model performances
 - **Custom analytics**: Purpose-built visualization and analysis pipeline for multi-model comparison
+- **Extended implementation**: Additional code for testing alternative AI models beyond OpenAI
 
 ## Overview
 
-This project provides three independent API calling scripts for dermoscopic image classification:
-- **OpenAI GPT Models**: Supports GPT-4, GPT-4.1, GPT-5, and O-series models
-- **Google Gemini**: Uses Gemini 1.5 Pro/Flash models
-- **Mistral AI**: Implements Mistral's vision-language models
+This project provides API calling scripts for dermoscopic image classification:
+- **Primary Focus**: Multiple OpenAI GPT model variants (GPT-4, GPT-4.1, GPT-5, and O-series models)
+- **Additional Implementation**: Code for testing alternative models such as Google Gemini and Mistral AI
 
 ## Features
 
@@ -114,7 +112,7 @@ pip install openai google-generativeai mistralai pandas pillow argparse
 
 ## Usage
 
-### OpenAI GPT Models
+### OpenAI GPT Models (Primary Implementation)
 ```bash
 python API_calling_v_0.1_gpt_5.py \
     --model gpt-4-turbo \
@@ -127,7 +125,9 @@ python API_calling_v_0.1_gpt_5.py \
     --directory result_openai
 ```
 
-### Google Gemini
+### Alternative Models (Additional Code for Testing)
+
+#### Google Gemini
 ```bash
 python API_calling_v_0.1_gemini.py \
     --model gemini-1.5-pro \
@@ -140,7 +140,7 @@ python API_calling_v_0.1_gemini.py \
     --directory result_gemini
 ```
 
-### Mistral AI
+#### Mistral AI
 ```bash
 python API_calling_v_0.1_mistral.py \
     --model mistral-small-latest \
@@ -255,8 +255,7 @@ If you use this code in your research, please cite our work and acknowledge the 
 @article{akhter2025evolving,
   title={Evolving performance of GPT models in dermoscopic diagnosis. Comment on "comparative assessment of GPT-4 vision in dermoscopic image analysis"},
   author={Akhter, Halima and Nouyed, Mohammad Iqbal and Adjeroh, Donald A and Hu, Gangqing},
-  journal={Journal of the American Academy of Dermatology},
-  note={Under review, Manuscript ID: JAAD-D-25-03452},
+  note={Under review},
   year={2025}
 }
 
