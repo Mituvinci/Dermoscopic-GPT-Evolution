@@ -4,7 +4,7 @@ A comprehensive dermoscopic image classification system that leverages multiple 
 
 ## 🚀 Research Background
 
-This project is an **extended version** of the work on dermoscopic image classification using GPT-4V with in-context learning (ICL). The original research by [Jinge Wang](https://github.com/JingeW/Dermoscopic-Image-ICL-GPT4) demonstrated that few-shot learning could boost GPT-4V classification accuracy from around 50% to 75% using just 2-3 examples.
+This project is an **extended version** of the work on dermoscopic image classification using GPT-4V with in-context learning (ICL). The original research by [Jinge Wang](https://github.com/JingeW/Dermoscopic-Image-ICL-GPT4) demonstrated that few-shot learning could boost GPT-4V classification accuracy from around 50% to 75% using just 2-3 examples.Results from this work also form the basis for making several complementary points comments on a work published by Tadros et al (2025) in JAAD: https://doi.org/10.1016/j.jaad.2025.08.032.
 
 ### 📄 Associated Research Paper
 
@@ -259,27 +259,8 @@ If you use this code in your research, please cite our work and acknowledge the 
   year={2025}
 }
 
-@misc{dermoscopic_gpt_evolution,
-  title={Dermoscopic GPT Evolution: Multi-Model AI Classification System},
-  author={Akhter, Halima and Nouyed, Mohammad Iqbal and Adjeroh, Donald A and Hu, Gangqing},
-  year={2025},
-  url={https://github.com/your-username/Dermoscopic-GPT-Evolution},
-  note={Extended work based on \url{https://github.com/JingeW/Dermoscopic-Image-ICL-GPT4}}
-}
-```
 
-**Please also cite the original foundational work**:
-```bibtex
-@article{wang2024boosting,
-  title={Boosting GPT-4V's Accuracy in Dermoscopic Classification with Few-Shot Learning},
-  author={Wang, Jinge and Hu, Gangqing},
-  journal={Journal of the American Academy of Dermatology},
-  volume={91},
-  number={6},
-  pages={E165--E166},
-  year={2024}
-}
-```
+
 
 ## Disclaimer
 
