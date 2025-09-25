@@ -228,7 +228,7 @@ This project is intended for research and educational purposes. Please ensure co
 
 ## Acknowledgments
 
-This work builds upon and extends the pioneering research by Jinge Wang on dermoscopic image classification using GPT-4V with in-context learning. We gratefully acknowledge the foundational contributions of the original work:
+This work builds upon and extends the research by Jinge Wang on dermoscopic image classification using GPT-4V with in-context learning. We gratefully acknowledge the foundational contributions of the original work:
 
 **Original Repository**: [Dermoscopic-Image-ICL-GPT4](https://github.com/JingeW/Dermoscopic-Image-ICL-GPT4) by Jinge Wang
 
