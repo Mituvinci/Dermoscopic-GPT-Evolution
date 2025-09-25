@@ -10,9 +10,9 @@ This project is an **extended version** of the pioneering work on dermoscopic im
 
 **"Evolving performance of GPT models in dermoscopic diagnosis. Comment on 'comparative assessment of GPT-4 vision in dermoscopic image analysis'"**
 
-- **Authors**: Halima Akhter, Donald A. Adjeroh, Gangqing Hu
+- **Authors**: Halima Akhter, Mohammad Iqbal Nouyed, Donald A. Adjeroh, Gangqing Hu
 - **Journal**: Journal of the American Academy of Dermatology (JAAD)
-- **Status**: Under review (Manuscript ID: JAAD-S-25-04696)
+- **Status**: Under review (Manuscript ID: JAAD-D-25-03452)
 - **Key Findings**:
   - Newer GPT models (GPT-4.1, GPT-5, o3) show marked improvement over earlier versions
   - Advanced prompting strategies enhance accuracy to 75-80%
@@ -254,15 +254,15 @@ If you use this code in your research, please cite our work and acknowledge the 
 ```bibtex
 @article{akhter2025evolving,
   title={Evolving performance of GPT models in dermoscopic diagnosis. Comment on "comparative assessment of GPT-4 vision in dermoscopic image analysis"},
-  author={Akhter, Halima and Adjeroh, Donald A and Hu, Gangqing},
+  author={Akhter, Halima and Nouyed, Mohammad Iqbal and Adjeroh, Donald A and Hu, Gangqing},
   journal={Journal of the American Academy of Dermatology},
-  note={Under review, Manuscript ID: JAAD-S-25-04696},
+  note={Under review, Manuscript ID: JAAD-D-25-03452},
   year={2025}
 }
 
 @misc{dermoscopic_gpt_evolution,
   title={Dermoscopic GPT Evolution: Multi-Model AI Classification System},
-  author={Akhter, Halima and Adjeroh, Donald A and Hu, Gangqing},
+  author={Akhter, Halima and Nouyed, Mohammad Iqbal and Adjeroh, Donald A and Hu, Gangqing},
   year={2025},
   url={https://github.com/your-username/Dermoscopic-GPT-Evolution},
   note={Extended work based on \url{https://github.com/JingeW/Dermoscopic-Image-ICL-GPT4}}
