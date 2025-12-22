@@ -255,7 +255,7 @@ If you use this code in your research, please cite our work and acknowledge the 
 @article{akhter2025evolving,
   title={Evolving performance of GPT models in dermoscopic diagnosis. Comment on "comparative assessment of GPT-4 vision in dermoscopic image analysis"},
   author={Akhter, Halima and Nouyed, Mohammad Iqbal and Adjeroh, Donald A and Hu, Gangqing},
-  note={Under review},
+  note={JAAD, Dec 2025.},
   year={2025}
 }
 
